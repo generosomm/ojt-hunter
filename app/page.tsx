@@ -68,7 +68,7 @@ async function Directory({ searchParams }: Pick<PageProps<"/">, "searchParams">)
             <p className="mt-1 text-sm text-ink-soft">Remove a filter, or check back after new roles are reviewed.</p>
           </div>
         ) : (
-          <div className="grid gap-3 xl:grid-cols-2">
+          <div className="grid grid-cols-1 gap-3 xl:grid-cols-2">
             {items.map((item) => (
               <OpportunityCard key={item.id} item={item} timeZone={config.timezone} requiredHours={viewer.requiredHours} maxHours={viewer.maxHours} tracked={tracked.get(item.id)} />
             ))}
